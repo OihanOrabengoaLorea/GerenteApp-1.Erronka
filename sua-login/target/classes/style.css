@@ -1,0 +1,57 @@
+/* Paleta: blanco, verde, rojo */
+.root-box, .right-pane { -fx-background-color: #FFFFFF; }
+.left-pane { -fx-background-color: #FAF0E0; }
+
+.title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E7D32;
+}
+.underline { -fx-background-color: #C62828; -fx-background-radius: 2; }
+.subtitle { -fx-font-size: 14px; -fx-text-fill: #666666; }
+
+.input {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CFCFCF;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 11 14 11 14;
+    -fx-font-size: 14px;
+}
+.input:focused {
+    -fx-border-color: #2E7D32;
+    -fx-border-width: 2;
+}
+
+.login-btn {
+    -fx-background-color: #2E7D32;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 12 0 12 0;
+    -fx-cursor: hand;
+}
+.login-btn:hover { -fx-background-color: #1B5E20; }
+.login-btn:disabled { -fx-opacity: 0.6; }
+
+.logout-btn {
+    -fx-background-color: #C62828;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 24 10 24;
+    -fx-cursor: hand;
+}
+.logout-btn:hover { -fx-background-color: #8E0000; }
+
+.error {
+    -fx-text-fill: #C62828;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.status { -fx-font-size: 12px; -fx-text-fill: #777777; }
+.dot-ok   { -fx-fill: #2E7D32; }
+.dot-bad  { -fx-fill: #C62828; }
+.dot-wait { -fx-fill: #BDBDBD; }

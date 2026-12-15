@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/GerenteApp-1_Erronka-MVC.iml" filepath="$PROJECT_DIR$/.idea/GerenteApp-1_Erronka-MVC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/GerenteApp-1_Erronka-MVC.iml" filepath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/GerenteApp-1_Erronka-MVC.iml" />
     </modules>
   </component>
 </project>

@@ -1,4 +1,4 @@
-package eus.sua.login;
+package eus.sua.login.model;
 
 import java.net.URI;
 import java.net.http.HttpClient;
@@ -14,8 +14,6 @@ public class ApiClient {
     /** Nombre del campo JSON que espera tu API (cámbialo si es otro: "password", "pasahitza"...) */
     public static final String PASS_FIELD = "Pasahitza";
     // =======================
-
-    public record LoginResult(boolean ok, int status, String message, String body) {}
 
     private final HttpClient http = HttpClient.newBuilder()
             .connectTimeout(Duration.ofSeconds(5))

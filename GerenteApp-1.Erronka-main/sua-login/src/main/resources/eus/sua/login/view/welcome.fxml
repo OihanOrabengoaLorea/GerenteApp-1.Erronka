@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox styleClass="right-pane" spacing="16" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="eus.sua.login.controller.WelcomeController">
+    <Label text="¡Ongi etorri!" styleClass="title"/>
+    <Label text="Login correcto. Aquí irá la pantalla principal." styleClass="subtitle"/>
+    <Button text="Cerrar sesión" styleClass="logout-btn" onAction="#onLogout"/>
+</VBox>

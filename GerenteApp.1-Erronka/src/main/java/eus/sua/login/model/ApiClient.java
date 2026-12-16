@@ -8,7 +8,7 @@ import java.time.Duration;
 
 public class ApiClient {
     
-    public static final String BASE_URL = "http://192.168.1.102:5044";
+    public static final String BASE_URL = "http://192.168.2.2:5000";
     /** POST {BASE_URL}{LOGIN_PATH}  con la contraseña en el cuerpo */
     public static final String LOGIN_PATH = "/api/erabiltzailea/";
     /** Nombre del campo JSON que espera tu API (cámbialo si es otro: "password", "pasahitza"...) */
@@ -33,9 +33,19 @@ public class ApiClient {
     }
 
     /** POST /api/erabiltzailea/ con {"password":"..."} : si la API responde 2xx, se entra. */
+    /** POST /api/erabiltzailea/ con {"Pasahitza":"123"} */
     public LoginResult login(String password) {
+        int pasahitza;
+        try {
+            pasahitza = Integer.parseInt(password.trim());
+        } catch (NumberFormatException e) {
+            return new LoginResult(false, -1, "La contraseña debe ser numérica", null);
+        }
+
         String url = BASE_URL + LOGIN_PATH;
-        String json = "{\"" + PASS_FIELD + "\":" + escapeJson(password) + "}";
+        // Las comillas alrededor del valor hacen que viaje como String
+        String json = "{\"" + PASS_FIELD + "\":\"" + String.valueOf(pasahitza) + "\"}";
+
         try {
             HttpRequest req = HttpRequest.newBuilder(URI.create(url))
                     .timeout(Duration.ofSeconds(8))

@@ -14,6 +14,9 @@ public final class Navigator {
     private static final String VIEW_DIR = "/eus/sua/login/view/";
     public static final String LOGIN = "login.fxml";
     public static final String WELCOME = "welcome.fxml";
+    public static final String USERS = "users.fxml";
+    public static final String STATS = "stats.fxml";
+    public static final String STOCK = "stock.fxml";
 
     private static Stage stage;
 
@@ -30,6 +33,7 @@ public final class Navigator {
     /** Sustituye la vista actual por otra. */
     public static void goTo(String view) {
         stage.getScene().setRoot(load(view));
+        stage.setMaximized(!LOGIN.equals(view));
     }
 
     private static Parent load(String view) {

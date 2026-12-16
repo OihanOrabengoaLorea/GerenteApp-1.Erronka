@@ -2,11 +2,9 @@ package eus.sua.login.controller;
 
 import javafx.fxml.FXML;
 
-/** Controlador de welcome.fxml (pantalla tras el login). */
+/** Menú principal. */
 public class WelcomeController {
-
-    @FXML
-    private void onLogout() {
-        Navigator.goTo(Navigator.LOGIN);
-    }
+    @FXML private void onUsers() { Navigator.goTo(Navigator.USERS); }
+    @FXML private void onStats() { Navigator.goTo(Navigator.STATS); }
+    @FXML private void onStock() { Navigator.goTo(Navigator.STOCK); }
 }

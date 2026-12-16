@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
-
-<VBox styleClass="right-pane" spacing="16" alignment="CENTER"
-      xmlns="http://javafx.com/javafx"
-      xmlns:fx="http://javafx.com/fxml"
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import eus.sua.login.view.Header?>
+<VBox styleClass="right-pane" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
       fx:controller="eus.sua.login.controller.WelcomeController">
-    <Label text="¡Ongi etorri!" styleClass="title"/>
-    <Label text="Login correcto. Aquí irá la pantalla principal." styleClass="subtitle"/>
-    <Button text="Cerrar sesión" styleClass="logout-btn" onAction="#onLogout"/>
+    <Header title="SUA kudeaketa" back="false"/>
+    <HBox styleClass="content" spacing="32" alignment="CENTER" VBox.vgrow="ALWAYS">
+        <Button text="Erabiltzaileak" styleClass="card" onAction="#onUsers"/>
+        <Button text="Estatistikak" styleClass="card" onAction="#onStats"/>
+        <Button text="Stockaren informazioa" styleClass="card" wrapText="true" onAction="#onStock"/>
+    </HBox>
 </VBox>

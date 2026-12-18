@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d95129f6-9bb7-4d81-bad3-6dfd078d7c63" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/GerenteApp-1_Erronka-MVC.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/GerenteApp-1_Erronka-MVC.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/Async.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/LoginController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/Navigator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/StatsController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/StockController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/UsersController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/WelcomeController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/model/ApiClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/model/Db.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/model/LoginResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/java/eus/sua/login/view/Header.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/login.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/stats.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/stock.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/users.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/welcome.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/logo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/papelera.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/src/main/resources/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/Async$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/Async.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/LoginController$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/LoginController$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/LoginController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/Navigator.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/StatsController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/StockController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/UsersController$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/UsersController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/WelcomeController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/ApiClient.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$Mapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$Stat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$Stock.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$User.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/LoginResult.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/Header.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/login.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/stats.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/stock.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/users.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/welcome.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/logo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/papelera.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp-1.Erronka-main/GerenteApp.1-Erronka/target/classes/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/App.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/Async.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/LoginController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/Navigator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/StatsController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/StockController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/UsersController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/controller/WelcomeController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/model/ApiClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/model/Db.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/model/LoginResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/java/eus/sua/login/view/Header.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/login.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/stats.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/stock.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/users.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/eus/sua/login/view/welcome.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/logo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/src/main/resources/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/App.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/Async$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/Async.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/LoginController$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/LoginController$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/LoginController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/Navigator.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/StatsController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/StockController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/UsersController$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/UsersController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/controller/WelcomeController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/ApiClient.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$Mapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$Stat.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$Stock.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db$User.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/Db.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/model/LoginResult.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/Header.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/login.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/stats.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/stock.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/users.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/eus/sua/login/view/welcome.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/logo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GerenteApp.1-Erronka/target/classes/style.css" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Ne8ECQZUjGuq80j0tYcPoqzHFR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Oihan/Documents/2MG3/Datu Atzipena/GerenteApp-1.Erronka",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="GerenteApp-1.Erronka" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="GerenteApp-1.Erronka" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d95129f6-9bb7-4d81-bad3-6dfd078d7c63" name="Changes" comment="" />
+      <created>1797596058408</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797596058408</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

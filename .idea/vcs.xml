@@ -2,5 +2,7 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../AplicacionGerente" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../ErronkaAPI/ErronkaAPI" vcs="Git" />
   </component>
 </project>

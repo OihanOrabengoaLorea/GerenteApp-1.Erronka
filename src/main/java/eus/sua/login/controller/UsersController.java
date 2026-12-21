@@ -13,6 +13,7 @@ import javafx.scene.layout.VBox;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.Random;
 import java.util.function.Function;
 
 public class UsersController {
@@ -23,7 +24,6 @@ public class UsersController {
     private void initialize() {
         column("Kontua / Rol", User::rol);
         column("Izena", User::izena);
-        column("Pasahitza", u -> String.valueOf(u.pasahitza()));
         TableColumn<User, Void> edit = new TableColumn<>("Editatu");
         edit.setCellFactory(c -> new TableCell<>() {
             private final Button btn = new Button("✎");
@@ -69,28 +69,38 @@ public class UsersController {
             Async.run(() -> { api.delete(u.id()); return true; }, r -> reload());
     }
 
+    static java.security.SecureRandom RNG = new java.security.SecureRandom();
+
+    //Pasahitza sortzeko metodoa
+    private static String pasahitzBerria(Object userId) {
+        return userId + String.format("%04d", RNG.nextInt(10000));
+    }
+
     /** Pop-up para crear (u = null) o editar un usuario. */
     private void popUp(User u) {
         ComboBox<String> rol = new ComboBox<>();
-        rol.setEditable(true);
+        rol.setEditable(false);
         rol.setMaxWidth(Double.MAX_VALUE);
         rol.getItems().addAll("biltegizain", "zerbitzaria", "sukaldaria");
         TextField izena = new TextField();
-        TextField pass = new TextField();
+        //Pasahitzarako botoia
+        String[] pendingPass = {null};
+        Label passInfo = new Label(u == null
+                ? "Pasahitza automatikoki sortuko da kontua sortzean."
+                : "Pasahitza ez da aldatuko.");
+        Button pass = new Button("Pasahitza berria sortu");
+        pass.setOnAction(e -> {
+            pendingPass[0] = pasahitzBerria(u.id());
+            passInfo.setText("Pasahitza berria: " + pendingPass[0]);
+        });
+        pass.setVisible(u != null);
+        pass.setManaged(u != null);
 
-        // Se muestran solo las 4 cifras; el ID se antepone solo
-        String oldDigits = "";
+
         if (u != null) {
-            String id = String.valueOf(u.id());
-            String full = String.valueOf(u.pasahitza());
-            if (full.startsWith(id) && full.length() == id.length() + 4)
-                oldDigits = full.substring(id.length());
             rol.setValue(u.rol());
             izena.setText(u.izena());
-            pass.setText(oldDigits);
         }
-        String passLabel = u == null ? "4 números (delante irá su ID)"
-                : "4 números (delante va el ID " + u.id() + ")";
 
         Dialog<ButtonType> dialog = new Dialog<>();
         dialog.setTitle(u == null ? "Kontua gehitu" : "Kontua editatu");
@@ -98,35 +108,58 @@ public class UsersController {
         ButtonType ok = new ButtonType(u == null ? "Gehitu" : "Eguneratu", ButtonBar.ButtonData.OK_DONE);
         dialog.getDialogPane().getButtonTypes().addAll(ok, ButtonType.CANCEL);
         VBox form = new VBox(8, new Label("Rol"), rol, new Label("Izena"), izena,
-                new Label(passLabel), pass);
+                new Label("Pasahitza"), pass, passInfo);
         form.setPrefWidth(300);
         dialog.getDialogPane().setContent(form);
 
-        String original = oldDigits;
         dialog.getDialogPane().lookupButton(ok).addEventFilter(ActionEvent.ACTION, e -> {
-            // Al editar, dejar vacío significa no cambiar la contraseña
-            boolean passOk = pass.getText().matches("\\d{4}")
-                    || (u != null && original.isEmpty() && pass.getText().isEmpty());
-            if (rol.getEditor().getText().isBlank() || izena.getText().isBlank() || !passOk) {
+            //Erabiltzailea sortzerakoan, ziurtatzen da rola eta izena aukeratu duela. Pasahitza zuzenean jartzen zaio
+            if (rol.getValue().isBlank() || izena.getText().isBlank()) {
                 e.consume();
                 new Alert(Alert.AlertType.WARNING,
-                        "Rellena rol y nombre, y escribe 4 números.").showAndWait();
+                        "Dena bete, rol eta izena.").showAndWait();
             }
         });
 
         if (dialog.showAndWait().orElse(ButtonType.CANCEL) != ok) return;
-        String newRol = rol.getEditor().getText().trim();
+        String newRol = rol.getValue().trim();
         String newIzena = izena.getText().trim();
-        String digits = pass.getText();
+
 
         if (u == null) {
-            Async.run(() -> { api.create(newRol, newIzena, digits); return true; }, r -> reload());
+            Async.run(() -> {
+                api.create(newRol, newIzena, pasahitzBerria("0"));
+                // 1) crear con una contraseña temporal aleatoria
+                User created = api.users().stream()
+                        .filter(x -> x.izena().equals(newIzena))
+                        .findFirst()
+                        .orElseThrow();
+                // 2) ya tenemos el ID: poner la contraseña definitiva
+                String azkenPasahitza = pasahitzBerria(created.id());
+                api.update(created.id(), Map.of("Pasahitza", azkenPasahitza));
+                return azkenPasahitza;
+            }, azkenPasahitza -> {
+                reload();
+                new Alert(Alert.AlertType.INFORMATION,
+                        "Kontua sortuta. Pasahitza: " + azkenPasahitza).showAndWait();
+            });
             return;
         }
+
+
         Map<String, Object> changes = new LinkedHashMap<>();
         if (!newRol.equals(u.rol())) changes.put("Rol", newRol);
         if (!newIzena.equals(u.izena())) changes.put("Izena", newIzena);
-        if (!digits.equals(original)) changes.put("Pasahitza", u.id() + digits);
+        if (pendingPass[0] != null) changes.put("Pasahitza", pendingPass[0]);
+
+        if (changes.isEmpty()) return;
+
+        Async.run(() -> { api.update(u.id(), changes); return pendingPass[0]; }, newPass -> {
+            reload();
+            if (newPass != null)
+                new Alert(Alert.AlertType.INFORMATION, "Pasahitza berria: " + newPass).showAndWait();
+        });
+
         Async.run(() -> { api.update(u.id(), changes); return true; }, r -> reload());
     }
 }
